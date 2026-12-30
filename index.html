@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreejan Sapkota — BCA Student &amp; Developer</title>
+  <meta name="description" content="Personal portfolio of Shreejan Sapkota — BCA student at Tribhuvan University in Kathmandu, Nepal. Focused on web development, Python programming, and data analysis." />
+  <meta name="theme-color" content="#0b0f19" id="theme-color-meta" />
+  <link rel="canonical" href="https://shreejansapkota.com.np/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shreejan Sapkota — BCA Student &amp; Developer" />
+  <meta property="og:description" content="Passionate about building modern web applications, exploring Python programming, and diving into data analysis." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shreejansapkota.com.np/" />
+  <meta property="og:image" content="web_photo.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Default to dark theme; restore user's explicit toggle choice if saved -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b0f19');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Subtle ambient glow matching the signature #38bdf8 / #facc15 palette -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Shreejan Sapkota home">
+        <span class="brand-text">Shreejan<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Let's Connect</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta reveal">
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              BCA Student &amp; Aspiring Developer
+            </span>
+            <span class="meta-divider" aria-hidden="true">/</span>
+            <span class="meta-time" id="nepal-time" aria-live="off">Kathmandu, Nepal</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Hi, I’m <span class="text-sky">Shreejan</span><br />
+            <em>Sapkota</em><span class="text-yellow">.</span>
+          </h1>
+
+          <p class="hero-lead reveal">
+            Passionate about building modern web applications, exploring <strong>Python programming</strong>, and diving into <strong>data analysis</strong> — currently studying BCA at Tribhuvan University in Kathmandu.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#projects">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a class="btn btn-outline" href="#contact">Get in Touch</a>
+          </div>
+
+          <!-- Quick social icon strip -->
+          <div class="hero-socials reveal" aria-label="Social links">
+            <a href="https://github.com/ShreejanSapkota" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/shreejansapkota" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.75 0h3.83v1.57h.05c.53-1.01 1.84-2.07 3.78-2.07 4.04 0 4.79 2.66 4.79 6.12v5.88h-4v-5.21c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.3h-4V9.75Z"/>
+              </svg>
+            </a>
+            <a href="https://www.x.com/shreejan_spk" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" title="X / Twitter">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@shreejansapkota007" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.51 3.55 12 3.55 12 3.55s-7.51 0-9.38.52A3.01 3.01 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.01 3.01 0 0 0 2.12 2.13c1.87.52 9.38.52 9.38.52s7.51 0 9.38-.52a3.01 3.01 0 0 0 2.12-2.13A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.55V8.45L15.82 12 9.6 15.55Z"/>
+              </svg>
+            </a>
+            <a href="mailto:shreejansapkota.2064@gmail.com" aria-label="Email Shreejan" title="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Folio Card -->
+        <aside class="hero-card reveal" aria-label="Shreejan Sapkota portrait and profile summary">
+          <div class="portrait-backdrop" aria-hidden="true"></div>
+          <div class="portrait-shell">
+            <div class="folio-header">
+              <span class="mono-label">shreejansapkota.com.np</span>
+              <span class="mono-label coord">27.71° N, 85.32° E</span>
+            </div>
+
+            <div class="portrait-frame">
+              <img
+                src="web_photo.png"
+                alt="Portrait of Shreejan Sapkota"
+                class="portrait-img"
+                width="640"
+                height="640"
+                loading="eager"
+              />
+            </div>
+
+            <dl class="folio-details">
+              <div>
+                <dt>Program</dt>
+                <dd>BCA · 1st Sem</dd>
+              </div>
+              <div>
+                <dt>University</dt>
+                <dd>Tribhuvan Univ.</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Kathmandu, NP</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Web · Python · Data</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">01 / About</span>
+          <h2 class="section-title">About <em>Me</em><span class="text-yellow">.</span></h2>
+          <p class="section-note">
+            Building strong foundations in software development, Python, and data-driven problem solving.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <div class="about-card reveal">
+            <p class="prose-lead">
+              I am an enthusiastic IT student currently studying <strong>Bachelor in Computer Applications (BCA)</strong> at Tribhuvan University (1st Semester).
+            </p>
+            <p>
+              Based in Kathmandu, Nepal, my core interests span across <strong>Web Development</strong>, <strong>Python Programming</strong>, and <strong>Data Analysis</strong>. I enjoy learning how modern digital products work under the hood and turning ideas into clean, practical interfaces.
+            </p>
+            <p>
+              My long-term goal is to transition into a proficient software developer who builds scalable applications, solves real-world problems through clean code, and leverages data-driven insights.
+            </p>
+
+            <div class="highlight-strip">
+              <div class="highlight-item">
+                <span class="highlight-label">Core Focus</span>
+                <span class="highlight-value">Web Dev &amp; Python</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Exploring</span>
+                <span class="highlight-value">Data Analysis</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Based In</span>
+                <span class="highlight-value">Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">02 / Skills</span>
+          <h2 class="section-title">Skills &amp; <em>Tech</em><span class="text-sky">.</span></h2>
+          <p class="section-note">
+            The core languages and technologies I’m actively working with and building upon.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon skill-icon--html" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 2l1.64 18.36L12 22.5l7.36-2.14L21 2H3zm14.42 5.79l-.21 2.24H9.1l.21 2.29h7.69l-.58 6.45L12 20l-4.42-1.23-.3-3.36h2.25l.15 1.7L12 17.75l2.32-.64.25-2.6H7.22L6.61 7.79h10.81z"/>
+                  </svg>
+                </span>
+                <span class="mono-label">Frontend</span>
+              </div>
+              <h3 class="skill-title">HTML5</h3>
+              <p class="skill-desc">Semantic markup, accessible document structure, and clean SEO-friendly page foundations.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon skill-icon--css" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 2l1.64 18.36L12 22.5l7.36-2.14L21 2H3zm14.42 5.79l-.79 8.95L12 18l-4.63-1.26-.31-3.51h2.26l.16 1.78L12 15.7l2.52-.69.27-2.92H8.85l-.2-2.25h6.35l.2-2.05H6.59l-.21-2.25h11.04v2.25z"/>
+                  </svg>
+                </span>
+                <span class="mono-label">Styling</span>
+              </div>
+              <h3 class="skill-title">CSS3</h3>
+              <p class="skill-desc">Responsive Flexbox &amp; Grid layouts, custom design systems, transitions, and modern dark UIs.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon skill-icon--js" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 3h18v18H3V3zm10.17 13.78c.32.52.73.9 1.46.9.61 0 1-.31 1-.73 0-.51-.4-.69-1.08-.99l-.37-.16c-1.07-.45-1.78-1.02-1.78-2.23 0-1.11.84-1.95 2.16-1.95.94 0 1.62.33 2.11 1.18l-1.15.74c-.25-.46-.53-.64-.96-.64-.43 0-.71.28-.71.64 0 .45.28.63.92.91l.37.16c1.26.54 1.97 1.09 1.97 2.33 0 1.33-1.05 2.06-2.45 2.06-1.37 0-2.26-.65-2.69-1.51l1.3-.71zm-5.22.14c.24.42.45.78.97.78.5 0 .81-.19.81-.95v-5.15h1.51v5.17c0 1.57-.92 2.28-2.26 2.28-1.21 0-1.92-.63-2.27-1.39l1.24-.74z"/>
+                  </svg>
+                </span>
+                <span class="mono-label">Interactivity</span>
+              </div>
+              <h3 class="skill-title">JavaScript</h3>
+              <p class="skill-desc">Dynamic DOM updates, client-side logic, interactive web apps, and data visualization prep.</p>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon skill-icon--python" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M11.91 2C7.98 2 8.23 3.7 8.23 3.7v1.77h3.75v.53H6.74S4 5.69 4 9.65c0 3.96 2.39 3.82 2.39 3.82h1.43v-1.84s-.08-2.39 2.35-2.39h4.05s2.27.04 2.27-2.2V4.16S16.84 2 11.91 2zm-2.2 1.24a.68.68 0 1 1 0 1.36.68.68 0 0 1 0-1.36zM12.09 22c3.93 0 3.68-1.7 3.68-1.7v-1.77h-3.75V18h5.24S20 18.31 20 14.35c0-3.96-2.39-3.82-2.39-3.82h-1.43v1.84s.08 2.39-2.35 2.39H9.78s-2.27-.04-2.27 2.2v2.88S7.16 22 12.09 22zm2.2-1.24a.68.68 0 1 1 0-1.36.68.68 0 0 1 0 1.36z"/>
+                  </svg>
+                </span>
+                <span class="mono-label">Data &amp; Code</span>
+              </div>
+              <h3 class="skill-title">Python</h3>
+              <p class="skill-desc">Problem solving, scripting, automation, and exploring data workflows with Pandas &amp; BeautifulSoup.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">03 / Education</span>
+          <h2 class="section-title">Education <em>Journey</em><span class="text-yellow">.</span></h2>
+          <p class="section-note">
+            Academic milestones in Kathmandu and across Nepal’s National Examination Board.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-marker timeline-marker--active" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <span class="badge badge--sky">2083 B.S. – Present</span>
+                  <span class="timeline-loc">Kathmandu, Nepal</span>
+                </div>
+                <h3 class="timeline-title">Bachelor in Computer Applications (BCA)</h3>
+                <p class="timeline-sub">Tribhuvan University · 1st Semester</p>
+                <p class="timeline-desc">Building core computer science, programming, web technology, and analytical foundations.</p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker timeline-marker--yellow" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <span class="badge badge--yellow">Completed 2081 B.S.</span>
+                  <span class="timeline-loc">Nepal</span>
+                </div>
+                <h3 class="timeline-title">Class 12 / NEB (+2)</h3>
+                <p class="timeline-sub">National Examination Board (NEB)</p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <span class="badge badge--sky">Completed 2079 B.S.</span>
+                  <span class="timeline-loc">Nepal</span>
+                </div>
+                <h3 class="timeline-title">Class 10 (SEE)</h3>
+                <p class="timeline-sub">National Examination Board (NEB)</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">04 / Roadmap</span>
+          <h2 class="section-title">Future <em>Projects</em><span class="text-sky">.</span></h2>
+          <p class="section-note">
+            Upcoming web apps, data analysis dashboards, and Python tools I plan to build.
+          </p>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All <span class="filter-count" data-count="all">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              Web App <span class="filter-count" data-count="web">1</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">
+              Python / Data <span class="filter-count" data-count="python">1</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="section-body">
+          <!-- Rendered dynamically from PROJECTS array in script.js -->
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-last" id="contact">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">05 / Contact</span>
+          <h2 class="section-title">Let’s <em>Connect</em><span class="text-yellow">.</span></h2>
+          <p class="section-note">
+            Feel free to reach out via email, phone, or any of my social profiles.
+          </p>
+
+          <div class="contact-direct">
+            <div class="contact-row">
+              <span class="mono-label">Email</span>
+              <div class="contact-value-row">
+                <a class="contact-link" href="mailto:shreejansapkota.2064@gmail.com" id="email-text">shreejansapkota.2064@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="shreejansapkota.2064@gmail.com" data-label="Email" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="mono-label">Phone</span>
+              <div class="contact-value-row">
+                <a class="contact-link" href="tel:+9779761412460">+977 9761412460</a>
+                <button type="button" class="copy-btn" data-copy="+9779761412460" data-label="Phone number" aria-label="Copy phone number">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="mono-label">Location</span>
+              <p class="contact-static">Kathmandu, Nepal</p>
+            </div>
+          </div>
+
+          <div class="socials">
+            <span class="mono-label">Social Profiles</span>
+            <ul class="social-grid">
+              <li>
+                <a href="https://www.linkedin.com/in/shreejansapkota" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.75 0h3.83v1.57h.05c.53-1.01 1.84-2.07 3.78-2.07 4.04 0 4.79 2.66 4.79 6.12v5.88h-4v-5.21c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.3h-4V9.75Z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/ShreejanSapkota" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/shreejan.sapkota.08/" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/shreejan.sapkota.08" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14-2.71 0-4.64 1.66-4.64 4.7v2.8H7v4h3V22h4v-8.5Z"/>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.x.com/shreejan_spk" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>
+                  </svg>
+                  <span>X / Twitter</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@shreejansapkota007" target="_blank" rel="noopener noreferrer" class="social-chip">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.51 3.55 12 3.55 12 3.55s-7.51 0-9.38.52A3.01 3.01 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.01 3.01 0 0 0 2.12 2.13c1.87.52 9.38.52 9.38.52s7.51 0 9.38-.52a3.01 3.01 0 0 0 2.12-2.13A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.55V8.45L15.82 12 9.6 15.55Z"/>
+                  </svg>
+                  <span>YouTube</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-body reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-head">
+              <h3 class="form-title">Send a message</h3>
+              <p class="form-subtitle">Fill this out to compose a pre-filled email straight to Shreejan.</p>
+            </div>
+
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required />
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+              <span class="field-error" id="error-email" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, idea, or opportunity…" required></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Prepare Email
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </button>
+              <span class="form-hint">Sends via your default mail app.</span>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year">2026</span> Shreejan Sapkota · Kathmandu, Nepal</p>
+      <div class="footer-right">
+        <a href="https://shreejansapkota.com.np" class="footer-domain">shreejansapkota.com.np</a>
+        <a href="#top" class="back-to-top">
+          Top
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" role="document">
+      <div class="modal-top">
+        <span class="mono-label" id="modal-meta">01 / Planned</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-art" id="modal-art" aria-hidden="true"></div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-details">
+        <div>
+          <span class="mono-label">Planned Features</span>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+        <div>
+          <span class="mono-label">Planned Stack</span>
+          <ul class="tag-list" id="modal-tags"></ul>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a href="https://github.com/ShreejanSapkota" class="btn btn-primary" id="modal-repo" target="_blank" rel="noopener noreferrer">
+          Follow on GitHub
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-outline" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
